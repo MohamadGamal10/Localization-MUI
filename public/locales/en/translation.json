@@ -1,0 +1,455 @@
+{
+    "navbar": {
+        "dashboard": "Dashboard",
+        "invoices_management": "Invoices Management",
+        "add_invoices": "Add Invoices",
+        "invoices": "Invoices",
+        "InprogressOrders": "In Progress Invoices",
+        "devices": "Devices",
+        "branches": "Branches",
+        "importing_invoices": "Importing Invoices",
+        "group_roles": "Group Roles",
+        "users": "Users",
+        "user_rights": "User Rights",
+        "settings": "Settings",
+        "company": "Company",
+        "importing": "Importing",
+        "company_settings": "Company Settings",
+        "search": "search...",
+        "change_language": "Change Language"
+    },
+    "statistics": {
+        "charts": {
+            "OrdersProgress": "Orders Progress",
+            "InValid": "InValid",
+            "Valid": "Valid",
+            "NoAction": "No Action",
+            "TopSellingPOS": "Top Selling POS",
+            "POS1": "POS 1",
+            "POS2": "POS 2",
+            "POS3": "POS 3"
+        },
+        "filters": {
+            "dateFrom": "Date From",
+            "dateTo": "Date To",
+            "device": "Device",
+            "customer": "Customer",
+            "allDevices": "All Devices",
+            "allCustomers": "All Customers"
+        },
+        "buttons": {
+            "applyFilters": "Apply Filters"
+        },
+        "table": {
+            "columns": {
+                "id": "ID",
+                "internalId": "Internal ID",
+                "customerName": "Customer Name",
+                "date": "Date",
+                "invoiceType": "Invoice Type",
+                "status": "Status"
+            },
+            "invoiceTypes": {
+                "invoice": "Invoice",
+                "creditNote": "Credit Note",
+                "debitNote": "Debit Note",
+                "receipt": "Receipt",
+                "returnReceipt": "Return Receipt",
+                "returnReceiptWithoutReference": "Return Receipt (No Ref)",
+                "exportInvoice": "Export Invoice",
+                "exportCreditNote": "Export Credit Note",
+                "exportDebitNote": "Export Debit Note",
+                "debitReceipt": "Debit Receipt",
+                "unknownType": "Unknown Type"
+            },
+            "statuses": {
+                "noAction": "No Action",
+                "valid": "Valid",
+                "invalid": "Invalid",
+                "validWithWarnings": "Valid (with warnings)"
+            },
+            "unknown": "Unknown"
+        },
+        "InProgressOrders": "In Progress Orders",
+        "StandardInvoices": "Standard Invoices",
+        "SimplifiedInvoices": "Simplified Invoices",
+        "Invoices": "Invoices",
+        "CreditNote": "Credit Note",
+        "DebitNote": "Debit Note",
+        "InvoicesSummary": "Invoices Summary",
+        "Invoicesfrom": "Invoices from",
+        "to": "to",
+        "SalesSummary": "Sales Summary",
+        "SalesAmount": "Sales Amount",
+        "TaxableSalesAmount": "Taxable Sales Amount",
+        "TaxAmount": "Tax Amount",
+        "NetTaxableAmount": "Net Taxable Amount"
+    },
+    "invoices": {
+        "invoiceDetails": "Invoice Details",
+        "invoiceNumber": "Invoice Number",
+        "referenceInvoiceNumber": "Reference Invoice Number",
+        "invoiceType": "Invoice Type",
+        "standardInvoice": "Standard Invoice",
+        "standardCreditNote": "Standard Credit Note",
+        "standardDebitNote": "Standard Debit Note",
+        "simplifiedInvoice": "Simplified Invoice",
+        "simplifiedCreditNote": "Simplified Credit Note",
+        "simplifiedDebitNote": "Simplified Debit Note",
+        "PostSerialNumber": "Post Serial Number",
+        "issueDate": "Issue Date",
+        "currency": "Currency",
+        "buyerIdentification": "Buyer Identification",
+        "buyerName": "Buyer Name",
+        "VATRegistrationNumber": "VAT Registration Number",
+        "customerType": "Customer Type",
+        "customerSchemaIdValue": "Customer Schema ID Value",
+        "streetName": "Street Name",
+        "district": "District",
+        "buildingNumber": "Building Number",
+        "city": "City",
+        "countryCode": "Country Code",
+        "postalCode": "Postal Code",
+        "lineItems": "Line Items",
+        "productOrServiceDescription": "Product or Service Description",
+        "quantity": "Quantity",
+        "unitPrice": "Unit Price",
+        "itemUnit": "Item Unit",
+        "taxType": "Tax Type",
+        "standardTax": "Standard Tax",
+        "exemptTax": "Exempt",
+        "zeroGoods": "Zero Goods",
+        "outOfScope": "Out Of Scope",
+        "taxRate": "Tax Rate",
+        "discountAmount": "Discount Amount",
+        "extraDiscount": "Extra Discount",
+        "table": {
+            "id": "ID",
+            "name": "Name",
+            "quantity": "QTY",
+            "salesPrice": "Sales Price",
+            "itemUnit": "Item Unit",
+            "taxType": "Tax Type",
+            "taxRate": "Tax Rate",
+            "discount": "Discount",
+            "taxReasonCode": "Tax Reason Code",
+            "taxReason": "Tax Reason",
+            "lineTotal": "Line Total",
+            "lineNet": "Line Net",
+            "actions": "Actions"
+        },
+        "InvoiceTaxableAmount": "Invoice Taxable Amount",
+        "VatTotalAmount": "Vat Total Amount",
+        "DiscountAmount": "Discount Amount",
+        "InvoiceGrossTotal": "Invoice Gross Total",
+        "saveInvoice": "Save Invoice",
+        "updateInvoice": "Update Invoice",
+        "InvoiceAllowanceAmount": "Invoice Allowance Amount",
+        "InvoiceAllowanceReasonCode": "Invoice Allowance Reason Code",
+        "InvoiceAllowanceReason": "Invoice Allowance Reason",
+        "InvoiceChargeAmount": "Invoice Charge Amount",
+        "InvoiceChargeReasonCode": "Invoice Charge Reason Code",
+        "InvoiceChargeReason": "Invoice Charge Reason",
+        "ItemAllowanceAmount": "Item Allowance Amount",
+        "ItemAllowanceReasonCode": "Item Allowance Reason Code",
+        "ItemAllowanceReason": "Item Allowance Reason",
+        "ItemChargeAmount": "Item Charge Amount",
+        "ItemChargeReasonCode": "Item Charge Reason Code",
+        "ItemChargeReason": "Item Charge Reason"
+    },
+    "allInvoices": {
+        "OrderManagement": "Order Management",
+        "dateFrom": "Date From",
+        "dateTo": "Date To",
+        "device": "Device",
+        "applyFilters": "Apply Filters",
+        "table": {
+            "id": "ID",
+            "internalId": "Internal ID",
+            "date": "Date",
+            "deviceName": "Device Name",
+            "invoiceType": "Invoice Type",
+            "status": "Status",
+            "actions": "Actions"
+        }
+    },
+    "inProgressIncoices": {
+        "ID": "ID",
+        "InvoiceID": "Invoice ID",
+        "Date": "Date",
+        "Customer": "Customer",
+        "CustomerID": "Customer ID",
+        "CustomerSchemeID": "Scheme ID",
+        "CustomerSchemeIDValue": "Scheme Value",
+        "CustomerTaxRegistration": "Tax Registration",
+        "CustomerType": "Customer Type",
+        "CustomerPostalZone": "Postal Code",
+        "CustomerCountrySubentity": "Subentity",
+        "CustomerPlotIdentification": "Plot ID",
+        "ItemId": "Item ID",
+        "ItemCode": "Item Code",
+        "ItemName": "Item Name",
+        "ItemTaxType": "Tax Type",
+        "ItemTaxPrec": "Tax %",
+        "ItemTaxReason": "Tax Reason",
+        "ItemTaxReasonCode": "Tax Reason Code",
+        "Qty": "Quantity",
+        "UnitType": "Unit Type",
+        "Price": "Price",
+        "Currency": "Currency",
+        "TotalSalesInvoice": "Total",
+        "TotalTax": "Tax Amount",
+        "DiscountAmount": "Discount Amount",
+        "DiscountPercent": "Discount %",
+        "ExtraInvoiceDiscount": "Extra Discount",
+        "InvoiceType": "Invoice Type",
+        "POSSerialNumber": "POS Serial",
+        "PaymentMethod": "Payment Method",
+        "ExchangeRate": "Exchange Rate",
+        "BuildingNumber": "Building No.",
+        "Street": "Street",
+        "City": "City",
+        "Governate": "Governate",
+        "CountryCode": "Country Code",
+        "Country": "Country",
+        "RegistrationTaxFlag": "Tax Flag",
+        "PurchaseOrderReference": "PO Reference",
+        "SalesOrderReference": "SO Reference",
+        "InternalBranchId": "Branch ID",
+        "UserCreatedId": "User ID",
+        "WeightQuantity": "Weight Qty",
+        "WeightUnitType": "Weight Unit",
+        "T1": "T1",
+        "TotalQ_P": "Total QP",
+        "TotalQ_P_Mins_Discount": "Total After Discount",
+        "ActualDeliveryDate": "Actual Delivery",
+        "LatestDeliveryDate": "Latest Delivery",
+        "RealDate": "Real Date",
+        "ReferenceDate": "Reference Date",
+        "UUID": "UUID",
+        "PreviousUUId": "Previous UUID",
+        "ReferenceOldUUID": "Old Reference UUID",
+        "PubURL": "Public URL",
+        "sent": "Sent",
+        "Status": "Status",
+        "Errors": "Errors/Warnings",
+        "actions": "Actions",
+        "Edit": "Edit",
+        "invoiceTypes": {
+            "0": "Standard Invoice",
+            "1": "Standard Credit Note",
+            "2": "Standard Debit Note",
+            "3": "Simplified Invoice",
+            "4": "Simplified Credit Note",
+            "9": "Simplified Credit Note",
+            "default": "Unknown"
+        },
+        "statuses": {
+            "0": "No Action",
+            "1": "Valid",
+            "2": "Valid with warnings",
+            "3": "Invalid",
+            "default": "Unknown"
+        }
+    },
+    "devices": {
+        "device_management": "Device Management",
+        "add_device": "Add Device",
+        "id": "ID",
+        "name": "Name",
+        "serial_number": "Serial Number",
+        "version": "Version",
+        "category": "Category",
+        "active": "Active",
+        "actions": "Actions"
+    },
+    "branches": {
+        "branches_management": "Branches Management",
+        "add_branch": "Add Branch",
+        "table": {
+            "id": "ID",
+            "code": "Code",
+            "name": "Name",
+            "tin": "TIN",
+            "address": "Address",
+            "country": "Country",
+            "actions": "Actions"
+        }
+    },
+    "importingInvoices": {
+        "importing_invoices": "Import Invoices",
+        "job": "Job",
+        "execute": "Execute",
+        "table": {
+            "id": "ID",
+            "invoiceId": "Invoice ID",
+            "date": "Date",
+            "customer": "Customer",
+            "currency": "Currency",
+            "itemName": "Item Name",
+            "qty": "QTY"
+        }
+    },
+    "groupRoles": {
+        "GroupRolesManagement": "Group Roles Management",
+        "add_role": "Add Role",
+        "table": {
+            "id": "ID",
+            "name": "Name",
+            "actions": "Actions"
+        }
+    },
+    "users": {
+        "UsersManagement": "Users Management",
+        "add_user": "Add User",
+        "table": {
+            "id": "ID",
+            "name": "Name",
+            "actions": "Actions"
+        }
+    },
+    "userRights": {
+        "UserRights": "User Rights",
+        "selectUser": "Select User",
+        "screens": "Screens",
+        "view": "View",
+        "create": "Create",
+        "edit": "Edit",
+        "delete": "Delete",
+        "save": "Save"
+    },
+    "companySettings": {
+        "company_settings": "Company Settings",
+        "CompanyName": "Company Name",
+        "CompanyRegistrationNumber": "Company Registration Number",
+        "CountryName": "Country Name",
+        "SystemEnvironment": "System Environment",
+        "SchemeIDRegType": "Scheme ID Registration Type",
+        "StreetName": "Street Name",
+        "BuildingNumber": "Building Number",
+        "PlotIdentification": "Plot Identification",
+        "CitySubdivisionName": "City Subdivision Name",
+        "CityName": "City Name",
+        "PostalZone": "Postal Zone",
+        "CountryCode": "Country Code",
+        "editSettings": "Edit Settings"
+    },
+    "importingSettings": {
+        "ImportSettingsManagement": "Import Settings Management",
+        "AddImportSetting": "Add Import Setting",
+        "table": {
+            "id": "ID",
+            "jobName": "Job Name",
+            "jobType": "Job Type",
+            "actions": "Actions"
+        }
+    },
+    "userRightsPermissions": {
+        "dashboard": {
+            "label": "Dashboard"
+        },
+        "invoices": {
+            "label": "Invoices"
+        },
+        "devices": {
+            "label": "Devices"
+        },
+        "branches": {
+            "label": "Branches"
+        },
+        "groupRoles": {
+            "label": "Group Roles"
+        },
+        "users": {
+            "label": "Users"
+        },
+        "userRights": {
+            "label": "User Rights"
+        },
+        "settings": {
+            "label": "Settings"
+        }
+    },
+    "deviceModal": {
+        "AddNewDevice": "Add New Device",
+        "EditDevice": "Edit Device",
+        "name": "Name",
+        "serial_number": "Serial Number",
+        "version": "Version",
+        "category": "Category",
+        "branch": "Branch",
+        "save": "Save",
+        "cancel": "Cancel"
+    },
+    "branchModal": {
+        "AddNewBranch": "Add New Branch",
+        "EditBranch": "Edit Branch",
+        "code": "Code",
+        "tin": "TIN",
+        "name": "Name",
+        "country": "Country",
+        "street": "Street",
+        "regionCity": "Region City",
+        "address": "Address",
+        "buildingNumber": "Building Number",
+        "floor": "Floor",
+        "landMark": "Land Mark",
+        "postalCode": "Postal Code",
+        "room": "Room",
+        "save": "Save",
+        "cancel": "Cancel"
+    },
+    "groupRoleModal": {
+        "AddNewGroupRole": "Add New Role",
+        "EditGroupRole": "Edit Role",
+        "name": "Name",
+        "save": "Save",
+        "cancel": "Cancel"
+    },
+    "userModal": {
+        "AddNewUser": "Add New User",
+        "EditUser": "Edit User",
+        "name": "Name",
+        "password": "Password",
+        "groupRole": "Group Role",
+        "save": "Save",
+        "cancel": "Cancel"
+    },
+    "importingModal": {
+        "AddNewImportSetting": "Import Settings Management",
+        "EditImportSetting": "Edit Import Setting",
+        "jobName": "Job Name",
+        "jobType": "Job Type",
+        "dbType": "DB Type",
+        "integrationType": "Integration Type",
+        "connectionStrign": "Connection Strign",
+        "query": "Query",
+        "mapping": "Mapping",
+        "odooURL": "Odoo URL",
+        "odooDB": "Odoo DB",
+        "odooUsername": "Odoo Username",
+        "odooPassword": "Odoo Password",
+        "xeroClientId": "Xero Client Id",
+        "xeroScopes": "Xero Scopes",
+        "xeroState": "Xero State",
+        "xeroEndPoint": "Xero End Point",
+        "xeroResponsPort": "Xero Respons Port",
+        "xeroRedirectUri": "Xero Redirect Uri",
+        "username": "Username",
+        "password": "Password",
+        "save": "Save",
+        "cancel": "Cancel"
+    },
+    "logout": "logout",
+    "license": {
+        "unlicensed": "هذا البرنامج غير مرخص",
+        "productId": "معرف المنتج",
+        "licenseKey": "مفتاح الترخيص",
+        "copy": "نسخ",
+        "paste": "لصق",
+        "validateLicense": "التحقق من الترخيص",
+        "invalidLicense": "مفتاح الترخيص غير صالح.",
+        "validated": "تم التحقق من الترخيص بنجاح!",
+        "fillFields": "يرجى ملء الحقول المطلوبة."
+    }
+}

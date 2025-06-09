@@ -1,0 +1,455 @@
+{
+    "navbar": {
+        "search": "بحث...",
+        "dashboard": "لوحة التحكم",
+        "invoices_management": "إدارة الفواتير",
+        "add_invoices": "إضافة فواتير",
+        "invoices": "الفواتير",
+        "InprogressOrders": "الفواتير قيد المعالجة",
+        "devices": "الأجهزة",
+        "branches": "الفروع",
+        "importing_invoices": "استيراد الفواتير",
+        "group_roles": "مجموعات الصلاحيات",
+        "users": "المستخدمين",
+        "user_rights": "صلاحيات المستخدمين",
+        "settings": "الإعدادات",
+        "company": "الشركة",
+        "importing": "الاستيراد",
+        "company_settings": "إعدادات الشركة",
+        "change_language": "تغيير اللغة"
+    },
+    "statistics": {
+        "charts": {
+            "OrdersProgress": "تقدم الطلبات",
+            "InValid": "غير صالح",
+            "Valid": "صالح",
+            "NoAction": "لا يوجد إجراء",
+            "TopSellingPOS": "أفضل نقاط البيع",
+            "POS1": "نقطة البيع 1",
+            "POS2": "نقطة البيع 2",
+            "POS3": "نقطة البيع 3"
+        },
+        "filters": {
+            "dateFrom": "التاريخ من",
+            "dateTo": "التاريخ إلى",
+            "device": "الجهاز",
+            "customer": "العميل",
+            "allDevices": "جميع الأجهزة",
+            "allCustomers": "جميع العملاء"
+        },
+        "buttons": {
+            "applyFilters": "تطبيق الفلاتر"
+        },
+        "table": {
+            "columns": {
+                "id": "الرقم",
+                "internalId": "الرقم الداخلي",
+                "customerName": "اسم العميل",
+                "date": "التاريخ",
+                "invoiceType": "نوع الفاتورة",
+                "status": "الحالة"
+            },
+            "invoiceTypes": {
+                "invoice": "فاتورة",
+                "creditNote": "إشعار دائن",
+                "debitNote": "إشعار مدين",
+                "receipt": "إيصال",
+                "returnReceipt": "إيصال مرتجع",
+                "returnReceiptWithoutReference": "إيصال مرتجع (بدون مرجع)",
+                "exportInvoice": "فاتورة تصدير",
+                "exportCreditNote": "إشعار دائن تصدير",
+                "exportDebitNote": "إشعار مدين تصدير",
+                "debitReceipt": "إيصال مدين",
+                "unknownType": "نوع غير معروف"
+            },
+            "statuses": {
+                "noAction": "بلا إجراء",
+                "valid": "صالح",
+                "invalid": "غير صالح",
+                "validWithWarnings": "صالح (مع تحذيرات)"
+            },
+            "unknown": "غير معروف"
+        },
+        "InProgressOrders": "الطلبات قيد المعالجة",
+        "StandardInvoices": "الفواتير العادية",
+        "SimplifiedInvoices": "الفواتير المبسطة",
+        "Invoices": "الفواتير",
+        "CreditNote": "إشعار دائن",
+        "DebitNote": "إشعار مدين",
+        "InvoicesSummary": "ملخص الفواتير",
+        "Invoicesfrom": "فواتير من",
+        "to": "إلى",
+        "SalesSummary": "ملخص المبيعات",
+        "SalesAmount": "قيمة المبيعات",
+        "TaxableSalesAmount": "قيمة المبيعات الخاضعة للضريبة",
+        "TaxAmount": "قيمة الضريبة",
+        "NetTaxableAmount": "صافي القيمة الخاضعة للضريبة"
+    },
+    "invoices": {
+        "invoiceDetails": "تفاصيل الفاتورة",
+        "invoiceNumber": "رقم الفاتورة",
+        "referenceInvoiceNumber": "رقم الفاتورة المرجعية",
+        "invoiceType": "نوع الفاتورة",
+        "standardCreditNote": "إشعار دائن ضريبي",
+        "standardDebitNote": "إشعار مدين ضريبي",
+        "simplifiedInvoice": "فاتورة مبسطة",
+        "simplifiedCreditNote": "إشعار دائن مبسط",
+        "simplifiedDebitNote": "إشعار مدين مبسط",
+        "PostSerialNumber": "رقم التسلسل البريدي",
+        "standardInvoice": "فاتورة ضريبية",
+        "issueDate": "تاريخ الإصدار",
+        "currency": "العملة",
+        "buyerIdentification": "بيانات المشتري",
+        "buyerName": "اسم المشتري",
+        "VATRegistrationNumber": "الرقم الضريبي",
+        "customerType": "نوع العميل",
+        "customerSchemaIdValue": "معرف مخطط العميل",
+        "streetName": "اسم الشارع",
+        "district": "الحي",
+        "buildingNumber": "رقم المبنى",
+        "city": "المدينة",
+        "countryCode": "رمز الدولة",
+        "postalCode": "الرمز البريدي",
+        "lineItems": "عناصر الفاتورة",
+        "productOrServiceDescription": "وصف المنتج أو الخدمة",
+        "quantity": "الكمية",
+        "unitPrice": "سعر الوحدة",
+        "itemUnit": "وحدة الصنف",
+        "taxType": "نوع الضريبة",
+        "standardTax": "الضريبة القياسية",
+        "exemptTax": "الضريبة المعفاة",
+        "zeroGoods": "السلع المعفاة",
+        "outOfScope": "خارج النطاق",
+        "taxRate": "نسبة الضريبة",
+        "discountAmount": "قيمة الخصم",
+        "extraDiscount": "خصم إضافي",
+        "table": {
+            "id": "الرقم",
+            "name": "الاسم",
+            "quantity": "الكمية",
+            "salesPrice": "سعر البيع",
+            "itemUnit": "وحدة الصنف",
+            "taxType": "نوع الضريبة",
+            "taxRate": "نسبة الضريبة",
+            "discount": "الخصم",
+            "taxReasonCode": "كود سبب الضريبة",
+            "taxReason": "سبب الضريبة",
+            "lineTotal": "الإجمالي",
+            "lineNet": "الصافي",
+            "actions": "الإجراءات"
+        },
+        "InvoiceTaxableAmount": "قيمة الفاتورة الخاضعة للضريبة",
+        "VatTotalAmount": "إجمالي ضريبة القيمة المضافة",
+        "DiscountAmount": "قيمة الخصم",
+        "InvoiceGrossTotal": "الإجمالي",
+        "saveInvoice": "حفظ الفاتورة",
+        "updateInvoice": "تحديث الفاتورة",
+        "InvoiceAllowanceAmount": "قيمة الخصم على الفاتورة",
+        "InvoiceAllowanceReasonCode": "رمز سبب الخصم على الفاتورة",
+        "InvoiceAllowanceReason": "سبب الخصم على الفاتورة",
+        "InvoiceChargeAmount": "قيمة الرسوم على الفاتورة",
+        "InvoiceChargeReasonCode": "رمز سبب الرسوم على الفاتورة",
+        "InvoiceChargeReason": "سبب الرسوم على الفاتورة",
+        "ItemAllowanceAmount": "قيمة الخصم على الصنف",
+        "ItemAllowanceReasonCode": "رمز سبب الخصم على الصنف",
+        "ItemAllowanceReason": "سبب الخصم على الصنف",
+        "ItemChargeAmount": "قيمة الرسوم على الصنف",
+        "ItemChargeReasonCode": "رمز سبب الرسوم على الصنف",
+        "ItemChargeReason": "سبب الرسوم على الصنف"
+    },
+    "allInvoices": {
+        "OrderManagement": "إدارة الطلبات",
+        "dateFrom": "التاريخ من",
+        "dateTo": "التاريخ إلى",
+        "device": "الجهاز",
+        "applyFilters": "تطبيق الفلاتر",
+        "table": {
+            "id": "الرقم",
+            "internalId": "الرقم الداخلي",
+            "date": "التاريخ",
+            "deviceName": "اسم الجهاز",
+            "invoiceType": "نوع الفاتورة",
+            "status": "الحالة",
+            "actions": "الإجراءات"
+        }
+    },
+    "inProgressIncoices": {
+        "ID": "المعرف",
+        "InvoiceID": "رقم الفاتورة",
+        "Date": "التاريخ",
+        "Customer": "العميل",
+        "CustomerID": "رقم العميل",
+        "CustomerSchemeID": "رقم المخطط",
+        "CustomerSchemeIDValue": "قيمة المخطط",
+        "CustomerTaxRegistration": "الرقم الضريبي",
+        "CustomerType": "نوع العميل",
+        "CustomerPostalZone": "الرمز البريدي",
+        "CustomerCountrySubentity": "المنطقة الفرعية",
+        "CustomerPlotIdentification": "رقم القطعة",
+        "ItemId": "معرف الصنف",
+        "ItemCode": "كود الصنف",
+        "ItemName": "اسم الصنف",
+        "ItemTaxType": "نوع الضريبة",
+        "ItemTaxPrec": "نسبة الضريبة",
+        "ItemTaxReason": "سبب الضريبة",
+        "ItemTaxReasonCode": "كود السبب",
+        "Qty": "الكمية",
+        "UnitType": "نوع الوحدة",
+        "Price": "السعر",
+        "Currency": "العملة",
+        "TotalSalesInvoice": "الإجمالي",
+        "TotalTax": "قيمة الضريبة",
+        "DiscountAmount": "مقدار الخصم",
+        "DiscountPercent": "نسبة الخصم",
+        "ExtraInvoiceDiscount": "خصم إضافي",
+        "InvoiceType": "نوع الفاتورة",
+        "POSSerialNumber": "رقم جهاز نقاط البيع",
+        "PaymentMethod": "طريقة الدفع",
+        "ExchangeRate": "سعر الصرف",
+        "BuildingNumber": "رقم المبنى",
+        "Street": "الشارع",
+        "City": "المدينة",
+        "Governate": "المحافظة",
+        "CountryCode": "رمز الدولة",
+        "Country": "الدولة",
+        "RegistrationTaxFlag": "علم الضريبة",
+        "PurchaseOrderReference": "مرجع أمر الشراء",
+        "SalesOrderReference": "مرجع أمر البيع",
+        "InternalBranchId": "معرف الفرع",
+        "UserCreatedId": "معرف المستخدم",
+        "WeightQuantity": "كمية الوزن",
+        "WeightUnitType": "وحدة الوزن",
+        "T1": "T1",
+        "TotalQ_P": "الإجمالي QP",
+        "TotalQ_P_Mins_Discount": "الإجمالي بعد الخصم",
+        "ActualDeliveryDate": "تاريخ التسليم الفعلي",
+        "LatestDeliveryDate": "أحدث تاريخ تسليم",
+        "RealDate": "التاريخ الفعلي",
+        "ReferenceDate": "تاريخ المرجع",
+        "UUID": "المعرف الفريد",
+        "PreviousUUId": "المعرف السابق",
+        "ReferenceOldUUID": "معرف المرجع القديم",
+        "PubURL": "الرابط العام",
+        "sent": "تم الإرسال",
+        "Status": "الحالة",
+        "Errors": "الأخطاء / التحذيرات",
+        "actions": "الإجراءات",
+        "Edit": "تعديل",
+        "invoiceTypes": {
+            "0": "فاتورة بيع",
+            "1": "إشعار خصم",
+            "2": "إشعار إضافة",
+            "3": "إيصال بيع",
+            "4": "إيصال مرتجع بيع",
+            "9": "إيصال مرتجع بيع",
+            "default": "غير معروف"
+        },
+        "statuses": {
+            "0": "لا إجراء",
+            "1": "صحيح",
+            "2": "صحيح مع تحذيرات",
+            "3": "غير صحيح",
+            "default": "غير معروف"
+        }
+    },
+    "devices": {
+        "device_management": "ادارة الجهاز",
+        "add_device": "إضافة جهاز",
+        "id": "الرقم",
+        "name": "الاسم",
+        "serial_number": "الرقم التسلسلي",
+        "version": "الإصدار",
+        "category": "الفئة",
+        "active": "نشط",
+        "actions": "الإجراءات"
+    },
+    "branches": {
+        "branches_management": "إدارة الفروع",
+        "add_branch": "إضافة فرع",
+        "table": {
+            "id": "الرقم",
+            "code": "الرمز",
+            "name": "الاسم",
+            "tin": "الرقم الضريبي (TIN)",
+            "address": "العنوان",
+            "country": "الدولة",
+            "actions": "الإجراءات"
+        }
+    },
+    "importingInvoices": {
+        "importing_invoices": "استيراد الفواتير",
+        "job": "المهمة",
+        "execute": "تنفيذ",
+        "table": {
+            "id": "الرقم",
+            "invoiceId": "رقم الفاتورة",
+            "date": "التاريخ",
+            "customer": "العميل",
+            "currency": "العملة",
+            "itemName": "اسم الصنف",
+            "qty": "الكمية"
+        }
+    },
+    "groupRoles": {
+        "GroupRolesManagement": "إدارة مجموعات الصلاحيات",
+        "add_role": "إضافة صلاحية",
+        "table": {
+            "id": "الرقم",
+            "name": "الاسم",
+            "actions": "الإجراءات"
+        }
+    },
+    "users": {
+        "UsersManagement": "إدارة المستخدمين",
+        "add_user": "إضافة مستخدم",
+        "table": {
+            "id": "الرقم",
+            "name": "الاسم",
+            "actions": "الإجراءات"
+        }
+    },
+    "userRights": {
+        "UserRights": "صلاحيات المستخدم",
+        "selectUser": "اختر المستخدم",
+        "screens": "الشاشات",
+        "view": "عرض",
+        "create": "إنشاء",
+        "edit": "تعديل",
+        "delete": "حذف",
+        "save": "حفظ"
+    },
+    "companySettings": {
+        "company_settings": "إعدادات الشركة",
+        "CompanyName": "اسم الشركة",
+        "CompanyRegistrationNumber": "رقم السجل التجاري",
+        "CountryName": "اسم الدولة",
+        "SystemEnvironment": "بيئة النظام",
+        "SchemeIDRegType": "نوع معرف المخطط",
+        "StreetName": "اسم الشارع",
+        "BuildingNumber": "رقم المبنى",
+        "PlotIdentification": "رقم القطعة",
+        "CitySubdivisionName": "اسم تقسيم المدينة",
+        "CityName": "اسم المدينة",
+        "PostalZone": "الرمز البريدي",
+        "CountryCode": "كود الدولة",
+        "editSettings": "تعديل الإعدادات"
+    },
+    "importingSettings": {
+        "ImportSettingsManagement": "إدارة إعدادات الاستيراد",
+        "AddImportSetting": "إضافة إعداد استيراد",
+        "table": {
+            "id": "الرقم",
+            "jobName": "اسم المهمة",
+            "jobType": "نوع المهمة",
+            "actions": "الإجراءات"
+        }
+    },
+    "userRightsPermissions": {
+        "dashboard": {
+            "label": "لوحة التحكم"
+        },
+        "invoices": {
+            "label": "الفواتير"
+        },
+        "devices": {
+            "label": "الأجهزة"
+        },
+        "branches": {
+            "label": "الفروع"
+        },
+        "groupRoles": {
+            "label": "مجموعات الصلاحيات"
+        },
+        "users": {
+            "label": "المستخدمون"
+        },
+        "userRights": {
+            "label": "صلاحيات المستخدم"
+        },
+        "settings": {
+            "label": "الإعدادات"
+        }
+    },
+    "deviceModal": {
+        "AddNewDevice": "إضافة جهاز جديد",
+        "EditDevice": "تعديل الجهاز",
+        "name": "الاسم",
+        "serial_number": "الرقم التسلسلي",
+        "version": "الإصدار",
+        "category": "الفئة",
+        "branch": "الفرع",
+        "save": "حفظ",
+        "cancel": "إلغاء"
+    },
+    "branchModal": {
+        "AddNewBranch": "إضافة فرع جديد",
+        "EditBranch": "تعديل الفرع",
+        "code": "الرمز",
+        "tin": "الرقم الضريبي",
+        "name": "الاسم",
+        "country": "الدولة",
+        "street": "الشارع",
+        "regionCity": "المنطقة / المدينة",
+        "address": "العنوان",
+        "buildingNumber": "رقم المبنى",
+        "floor": "الطابق",
+        "landMark": "علامة مميزة",
+        "postalCode": "الرمز البريدي",
+        "room": "الغرفة",
+        "save": "حفظ",
+        "cancel": "إلغاء"
+    },
+    "groupRoleModal": {
+        "AddNewGroupRole": "إضافة مجموعة صلاحيات جديدة",
+        "EditGroupRole": "تعديل مجموعة صلاحيات",
+        "name": "الاسم",
+        "save": "حفظ",
+        "cancel": "إلغاء"
+    },
+    "userModal": {
+        "AddNewUser": "إضافة مستخدم جديد",
+        "EditUser": "تعديل المستخدم",
+        "name": "الاسم",
+        "password": "كلمة المرور",
+        "groupRole": "مجموعة الصلاحيات",
+        "save": "حفظ",
+        "cancel": "إلغاء"
+    },
+    "importingModal": {
+        "AddNewImportSetting": "إضافة إعدادات الاستيراد",
+        "EditImportSetting": "تعديل إعداد الاستيراد",
+        "jobName": "اسم المهمة",
+        "jobType": "نوع المهمة",
+        "dbType": "نوع قاعدة البيانات",
+        "integrationType": "نوع التكامل",
+        "connectionStrign": "سلسلة الاتصال",
+        "query": "الاستعلام",
+        "mapping": "الربط",
+        "odooURL": "رابط Odoo",
+        "odooDB": "قاعدة بيانات Odoo",
+        "odooUsername": "اسم مستخدم Odoo",
+        "odooPassword": "كلمة مرور Odoo",
+        "xeroClientId": "معرّف عميل Xero",
+        "xeroScopes": "نطاقات Xero",
+        "xeroState": "حالة Xero",
+        "xeroEndPoint": "نقطة نهاية Xero",
+        "xeroResponsPort": "منفذ استجابة Xero",
+        "xeroRedirectUri": "رابط إعادة التوجيه Xero",
+        "username": "اسم المستخدم",
+        "password": "كلمة المرور",
+        "save": "حفظ",
+        "cancel": "إلغاء"
+    },
+    "logout": "تسجيل الخروج",
+    "licence": {
+        "unlicensed": "This program is not licensed",
+        "productId": "Product ID",
+        "licenseKey": "License Key",
+        "copy": "Copy",
+        "paste": "Paste",
+        "validateLicense": "Validate License",
+        "invalidLicense": "Invalid license key.",
+        "validated": "License validated successfully!",
+        "fillFields": "Please fill in both fields."
+    }
+}
